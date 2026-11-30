@@ -1,0 +1,58 @@
+Conexiones
+
+Teclado 4x4
+
+Filas: 36, 38, 40, 42
+Columnas: 44, 46, 48, 34
+
+LCD 16x2 (paralelo)
+
+RS: 12
+EN: 11
+D4: 5
+D5: 4
+D6: 3
+D7: 2
+RW: GND
+V0: potenciómetro (contraste)
+
+Sensor de efecto Hall (puerta)
+
+Señal: A0
+
+Fotorresistencia
+
+Señal: A2
+
+DHT11 (temperatura y humedad)
+
+Señal: A3
+
+Buzzer
+
+Señal: A4
+
+RFID RC522
+
+SDA (SS): 53
+RST: 49
+MOSI: 51
+MISO: 50
+SCK: 52
+Alimentación: 3.3V
+IRQ: sin conectar
+
+LED RGB (ánodo común)
+
+Rojo: 24
+Verde: 26
+Azul: 22
+Común: 5V
+
+Servo
+
+Señal: 9
+
+Ventilador (relé o transistor)
+
+Señal: 28
